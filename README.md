@@ -216,6 +216,7 @@ _Please check the [contribution guidelines](contributing.md) for info on formatt
 - [Tarifa, Spain](http://www.webworktravel.com/tarifa-digital-nomad-guide/)
 - [Chiang Mai, Thailand](http://www.johnnyfd.com/2015/07/johnnys-guide-to-chiang-mai-thailand.html)
 - [Hoi An, Vietnam](http://www.neverendingvoyage.com/digital-nomad-hoi-an-guide/)
+- [Bangkok, Thailand](https://thenomadcreator.com/cities/bangkok/?utm_source=community&utm_medium=post&utm_campaign=c59038bb) - City guide with official sources and check dates for visas and stay-day counts, 90-day reporting, hospitals, international schools and places to work.
 
 ## Travel Visas
 - [Brazil - Itamaraty](http://www.portalconsular.itamaraty.gov.br/tabela-de-vistos-para-cidadaos-brasileiros) - Information about visas for Brazilians.
