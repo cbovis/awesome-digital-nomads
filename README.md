@@ -219,6 +219,7 @@ _Please check the [contribution guidelines](contributing.md) for info on formatt
 
 ## Travel Visas
 - [Brazil - Itamaraty](http://www.portalconsular.itamaraty.gov.br/tabela-de-vistos-para-cidadaos-brasileiros) - Information about visas for Brazilians.
+- [SchengenZen](https://schengenzen.com) - Free Schengen 90/180-day calculator: days left, the last day you can stay and when 90 days are available again. Web version in English, Ukrainian, Russian, Spanish and Serbian, plus an iPhone app that tracks your days automatically.
 
 ## License
 
