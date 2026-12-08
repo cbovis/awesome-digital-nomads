@@ -153,6 +153,7 @@ _Please check the [contribution guidelines](contributing.md) for info on formatt
 - [Monzo](https://monzo.com) - Smartphone-friendly UK bank with zero fees abroad.
 - [Multi-currency budgeting with Google Sheets](https://medium.com/@richdecibels/multi-currency-budgeting-for-digital-nomads-68da7687e3d1) - use some clever Google Sheets formulas to track predicted income and expenses in any currency.
 - [Local Bitcoins](https://localbitcoins.com/) - Trade Bitcoins for money, in person or remotely.
+- [LLCformation.cc](https://llcformation.cc/non-us-founders) - Verified first-year and 5-year US LLC state filing fees, EIN without SSN, and Form 5472 guides for non-US founders.
 
 ## Security & Backup
 - [Avast Antivirus](https://avast.com) - The worlds number one free antivirus solution.
