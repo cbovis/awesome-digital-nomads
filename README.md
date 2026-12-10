@@ -63,6 +63,7 @@ _Please check the [contribution guidelines](contributing.md) for info on formatt
 
 ## Flights
 - [Kiwi.com](http://kiwi.com) - Advanced flexible search tool for finding cheap flights.
+- [Phoenixway](https://phoenixway.site) - Flight fares for 800+ airports and 80,000+ routes, with the cheapest month to fly and a free embeddable price widget.
 - [Kayak](http://kayak.com/flights) - View pricing trends for journeys and set up price alerts.
 - [AirWander](http://airwander.com) - New kid on the block that helps you discover stopover destinations that'll save you money on your journey.
 - [FlyOnward](http://flyonward.com) - Rent an onward flight ticket for $9.99 to satisfy immigration requirements in countries such as Malaysia and New Zealand.
