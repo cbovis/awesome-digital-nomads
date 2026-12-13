@@ -179,6 +179,7 @@ _Please check the [contribution guidelines](contributing.md) for info on formatt
 - [Project Fi](http://fi.google.com) - One single low cost plan for all of your phone calls, SMS and mobile data worldwide - _U.S Citizens on Android only_.
 - [Airalo](https://www.airalo.com/) - Inexpensive global eSIM provider for mobile data.
 - [Rebtel](https://www.rebtel.com/en/) - Cheap international calls anywhere in the world. Alternative to Skype.
+- [InternationalCall.co](https://internationalcall.co/) - Pay-as-you-go browser and iOS calling to landlines, mobiles, banks, and 1-800 numbers in 208 countries with transparent per-minute rates, no subscription, and no SIM swap (live open-data rates at [internationalcall.co/pricing](https://internationalcall.co/pricing)).
 
 ## Languages
 - [Google Translate](http://translate.google.com) - The big daddy of translation apps with support for over 100 languages and 50 offline languages as well as photo translation - _iOS and Android_.
