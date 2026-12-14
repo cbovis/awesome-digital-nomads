@@ -219,6 +219,7 @@ _Please check the [contribution guidelines](contributing.md) for info on formatt
 
 ## Travel Visas
 - [Brazil - Itamaraty](http://www.portalconsular.itamaraty.gov.br/tabela-de-vistos-para-cidadaos-brasileiros) - Information about visas for Brazilians.
+- [VisaPhotos](https://visaphotos.fly.dev/) - Free compliance checker for visa and passport photos across 110+ countries. Verifies size, background, and biometric specs before submission.
 
 ## License
 
