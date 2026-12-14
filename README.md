@@ -200,6 +200,7 @@ _Please check the [contribution guidelines](contributing.md) for info on formatt
 - [Trello](https://trello.com) - Trello’s boards, lists, and cards enable you to organize and prioritize your projects in a fun, flexible and rewarding way.
 - [Basecamp](https://basecamp.com) - Basecamp organizes your projects, internal communications, and client work in one place so you have a central source of truth.
 - [Taskade](https://taskade.com) - Create notes, checklists, and outlines with your team. Collaborate and edit together in real-time.
+- [Standup Tools](https://standup.tools/) - Share a speaker queue and task board during live remote standups, with optional arcade draws.
 
 ## Miscellaneous
 - [Noizio](http://noiz.io) - Ambient sound mixer to help you focus in busy places. Parisian Cafe during a thunderstorm? Check! - _iOS and Android_.
