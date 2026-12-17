@@ -34,7 +34,7 @@ _Please check the [contribution guidelines](contributing.md) for info on formatt
 - [Nomad List](http://nomadlist.com) - Search for your next base using digital nomad friendly filters such as internet quality, living costs, and places to work.
 - [Atlas Obscura](http://atlasobscura.com) - The definitive guide to the world's wondrous and curious places.
 - [Wikivoyage](http://wikivoyage.org) - Fantastic free travel guides that anyone can edit.
-- [Triposo](http://triposo.com/gettheapp/) - Smart offline travel guides for your phone and tablet - _iOS and Android_.
+- [TravelRuter](https://travelruter.com) - Free web trip planner with a shared map, day-by-day itinerary builder, and multi-stop route planner.
 - [Time Out](http://www.timeout.com) - Worldwide guide to art and entertainment, food and drink, film, travel and more.
 - [The Basetrip](https://www.thebasetrip.com) - Essential information for your next destination and how it compares to your home country.
 - [DESTIGOGO](https://destigogo.com) - Planning a short trip away from work on a budget? Use this simple tool to discover destinations that fit your timeframe and budget.
