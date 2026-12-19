@@ -219,6 +219,7 @@ _Please check the [contribution guidelines](contributing.md) for info on formatt
 
 ## Travel Visas
 - [Brazil - Itamaraty](http://www.portalconsular.itamaraty.gov.br/tabela-de-vistos-para-cidadaos-brasileiros) - Information about visas for Brazilians.
+- [Italy Blueprint Schengen Day Calculator](https://www.italyblueprint.com/schengen-calculator) - Count days across multiple trips in a rolling 180-day window without signing up.
 
 ## License
 
