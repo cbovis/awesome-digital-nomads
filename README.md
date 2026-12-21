@@ -219,6 +219,7 @@ _Please check the [contribution guidelines](contributing.md) for info on formatt
 
 ## Travel Visas
 - [Brazil - Itamaraty](http://www.portalconsular.itamaraty.gov.br/tabela-de-vistos-para-cidadaos-brasileiros) - Information about visas for Brazilians.
+- [NomadSignal](https://nomadsignal.io) - Compares tax, residency, visas and funding across jurisdictions, with sources, dates and confidence on every field.
 
 ## License
 
