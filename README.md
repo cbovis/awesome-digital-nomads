@@ -208,6 +208,8 @@ _Please check the [contribution guidelines](contributing.md) for info on formatt
 - [One Way Ticket](http://digitalnomaddocumentary.com) - A documentary looking at the rise of the digital nomad around the world. Through interviews with advocates, academics and authorities, this film examines issues surrounding the supposed "dream life".
 - [Hecatee, your anti-jetlag coach](https://play.google.com/store/apps/details?id=com.hecatee) - Android app which creates personalized anti-jetlag protocol
 
+- [SleepCalcPro](https://sleepcalcpro.com) - Free sleep calculator to plan bedtime and wake-up times around 90-minute sleep cycles, helpful for keeping a routine across time zones.
+
 ## Destination Guides
 - [Ubud, Bali](http://www.neverendingvoyage.com/digital-nomad-guide-living-in-ubud/)
 - [Medellín, Colombia](http://www.webworktravel.com/medellin-digital-nomad/#wheretowork)
