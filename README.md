@@ -176,6 +176,7 @@ _Please check the [contribution guidelines](contributing.md) for info on formatt
 - [WiFi Map](http://www.wifimap.io) - Get access to over 100 million free wifi hotspots worldwide - _iOS and Android_.
 - [Prepaid Data Sim Card Wiki](http://prepaid-data-sim-card.wikia.com/wiki/Prepaid_SIM_with_data) - Find out information on prepaid sim cards in over 150 countries.
 - [ChatSim](http://chatsim.com) - Unlimited chat using your favourite apps in over 150 countries for a single yearly fee.
+- [NoIDeSim](https://www.noidesim.com/) - Data-only travel eSIM for 180+ countries; buy in a minute without ID or account and pay with crypto or Telegram Stars.
 - [Project Fi](http://fi.google.com) - One single low cost plan for all of your phone calls, SMS and mobile data worldwide - _U.S Citizens on Android only_.
 - [Airalo](https://www.airalo.com/) - Inexpensive global eSIM provider for mobile data.
 - [Rebtel](https://www.rebtel.com/en/) - Cheap international calls anywhere in the world. Alternative to Skype.
